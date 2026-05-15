@@ -1,0 +1,126 @@
+@import url("/luci-static/openwrt.org/mobile.css");
+
+body {
+	padding: 0 0 12px;
+	font-size: 14px;
+}
+
+#menubar,
+#maincontainer,
+.forum-footer-wrap,
+.forum-auth-shell {
+	width: auto;
+	max-width: none;
+	margin-left: 8px;
+	margin-right: 8px;
+}
+
+#menubar {
+	margin-top: 8px;
+}
+
+div.hostinfo {
+	flex: 1 1 100%;
+}
+
+#indicators,
+#modemenu {
+	flex: 1 1 100%;
+	margin: 0;
+}
+
+#modemenu {
+	padding-right: 0;
+}
+
+#modemenu a {
+	padding: 8px 10px;
+}
+
+#mainmenu {
+	border: 1px solid #6e87aa;
+	background: #eff4fa;
+}
+
+#mainmenu ul.l1 > li > a {
+	border-color: #2f4f78;
+	background: linear-gradient(180deg, #6b8ab3, #4f709d 58%, #3f618e);
+	color: #fff;
+}
+
+#mainmenu ul.l1 ul.l2 {
+	top: 2.2em;
+	background: #f7fafe;
+	box-shadow: none;
+}
+
+#mainmenu ul.l2 > li > a {
+	padding: 7px 10px;
+}
+
+#maincontent {
+	padding: 0.35em;
+}
+
+#tabmenu {
+	margin: -0.35em -0.35em 0.5em;
+	padding: 6px;
+}
+
+#tabmenu::before {
+	display: block;
+	margin: 0 0 6px;
+}
+
+ul.cbi-tabmenu {
+	padding-left: 0;
+}
+
+ul.cbi-tabmenu li,
+#tabmenu ul li {
+	flex: 1 1 calc(50% - 4px);
+}
+
+ul.cbi-tabmenu li a,
+#tabmenu ul li a {
+	text-align: center;
+}
+
+.cbi-value {
+	padding: 7px;
+}
+
+.cbi-value-title {
+	float: none;
+	width: 100%;
+	line-height: 1.4;
+}
+
+.cbi-value-field {
+	width: 100%;
+	margin: 0;
+	padding-top: 4px;
+}
+
+.cbi-value-description {
+	margin-top: 6px;
+}
+
+.cbi-page-actions,
+.actions {
+	padding: 8px;
+}
+
+.forum-footer-stats,
+.forum-footer-copy {
+	padding: 8px;
+}
+
+.forum-auth-hero,
+.forum-auth-panel {
+	padding: 12px;
+}
+
+.forum-auth-hero h1 {
+	font-size: 20px;
+}

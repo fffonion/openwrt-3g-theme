@@ -1,0 +1,25 @@
+{% if (!blank_page): %}
+<div class="clear"></div>
+</div>
+</div>
+
+<div class="forum-footer-wrap">
+	<div class="forum-footer-stats">
+		<span>Board Stats</span>
+		<span>{{ version.distname }} {{ version.distversion }}</span>
+		<span>{{ version.luciname }} {{ version.luciversion }}</span>
+	</div>
+
+	<p class="luci forum-footer-copy">
+		Powered by {{ version.luciname }} ({{ version.luciversion }})
+		{% if (lua_active): %}
+			/ {{ _('Lua compatibility mode active') }}
+		{% endif %}
+	</p>
+</div>
+
+<script>L.require('menu-openwrt')</script>
+{% endif %}
+
+</body>
+</html>
